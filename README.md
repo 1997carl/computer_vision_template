@@ -1,5 +1,5 @@
 # Camera Image Processing System
-#项目dev版本
+#项目fix版本
 ## 项目概述
 这是一个基于Python的摄像头图像处理系统，能够实时捕获摄像头图像，进行二值化处理，添加时间戳，并在前端界面显示处理结果。
 
