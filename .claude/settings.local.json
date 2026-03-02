@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python print_time.py)"
+    ]
+  }
+}
